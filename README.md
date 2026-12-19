@@ -28,6 +28,11 @@ npm run seed             # creates demo@example.com / password123
 npm run dev               # http://localhost:4000
 ```
 
+For a cross-site production deployment (for example, a Vercel frontend and Render backend),
+set `CLIENT_ORIGIN` to the exact frontend URL and `COOKIE_SECURE="true"` on the backend.
+The server then emits `Secure; SameSite=None` auth cookies so browsers can send them across
+the frontend/backend domains.
+
 ### 3. Client
 
 ```bash
